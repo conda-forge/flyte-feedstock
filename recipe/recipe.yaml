@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.17.2"
+  version: "2.17.3"
 
 package:
   name: flyte
@@ -10,7 +10,7 @@ package:
 source:
   # PyPI only has a wheel.
   url: https://github.com/flyteorg/flyte-sdk/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 8951ccf6f06459f8cb863bc5a2633d4b6dc60a852172f13238347d6fb72d17b0
+  sha256: af6dd2c9e9ba6ca8e52d63aa38be1e9e5b5a3e5226f0ec8aae87f9680adeb786
 
 build:
   number: 0
